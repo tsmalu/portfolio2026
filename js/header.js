@@ -46,3 +46,21 @@
       </nav>
     </div>`;
 })();
+
+/* Google Analytics: registra cliques de contato e links externos como eventos */
+(function () {
+  if (window.__maluCliquesGA) return;
+  window.__maluCliquesGA = true;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || typeof window.gtag !== "function") return;
+    var href = a.getAttribute("href") || "";
+    var nome = null;
+    if (href.indexOf("wa.me") !== -1 || href.indexOf("whatsapp") !== -1) nome = "contato_whatsapp";
+    else if (href.indexOf("mailto:") === 0) nome = "contato_email";
+    else if (href.indexOf("linkedin.com") !== -1) nome = "clique_linkedin";
+    else if (href.indexOf("behance.net") !== -1) nome = "clique_behance";
+    if (!nome) return;
+    window.gtag("event", nome, { link_url: href, page_path: location.pathname, transport_type: "beacon" });
+  }, true);
+})();
