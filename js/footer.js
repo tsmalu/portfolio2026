@@ -18,7 +18,7 @@
       { label: "Blog", href: "/blog.html" },
     ],
     projects: [
-      { label: "Plataforma jurídica CBRdoc", href: "/cases/cbrdoc.html" },
+      { label: "Acompanhamento jurídico em plataforma SaaS", href: "/cases/cbrdoc.html" },
       { label: "Plataforma ESG", href: "/cases/esg.html" },
       { label: "Jogo de xadrez", href: "/cases/xadrez.html" },
     ],

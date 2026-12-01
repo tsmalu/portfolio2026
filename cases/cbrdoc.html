@@ -6,7 +6,7 @@ redirect_from: /case-cbrdoc.html
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Plataforma jurídica CBRdoc · Malu</title>
+<title>Acompanhamento jurídico em plataforma SaaS · Malu</title>
 <link rel="canonical" href="https://maludesign.com.br/cases/cbrdoc.html">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PRSKEFYKZ7"></script>
@@ -34,9 +34,29 @@ redirect_from: /case-cbrdoc.html
 .h4 { margin: var(--space-8) 0 0; font-size: var(--fs-sub); line-height: var(--lh-sub); font-weight: 700; color: var(--fg); }
 .slot { border: 1.5px dashed var(--line); border-radius: var(--radius-lg); background: var(--surface); min-height: 260px; display: grid; place-items: center; text-align: center; padding: var(--space-24); color: var(--muted); font-size: var(--fs-small); line-height: var(--lh-small); }
 .cm-media img { display: block; width: 100%; height: auto; }
+.cm-media--clear { background: none; border-radius: 0; }
 .cm-media .slot { display: none; }
 .cm-media.is-missing img { display: none; }
 .cm-media.is-missing .slot { display: grid; }
+.caption { margin: 0; font-size: var(--fs-xs); line-height: var(--lh-xs); color: var(--muted); }
+figure.stack { margin: 0; }
+.deck { margin: var(--space-8) 0 0; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--color-text); }
+.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-fluid-24); }
+.cards--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-16); }
+.card-t { background: var(--surface); border: 1px solid var(--color-border-subtle); border-radius: var(--radius-lg); padding: var(--space-fluid-24); display: flex; flex-direction: column; gap: var(--space-8); min-width: 0; }
+.card-t p { margin: 0; font-size: var(--fs-small); line-height: var(--lh-small); }
+.card-t .k { font-size: var(--fs-xs); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); line-height: var(--lh-xs); }
+.card-t .t { font-weight: 600; color: var(--fg); }
+.card-t p:not(.k):not(.t) { font-size: var(--fs-xs); line-height: var(--lh-xs); }
+@media (max-width: 1000px) { .cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .cards--4 { grid-template-columns: minmax(0, 1fr); } }
+.media--scroll { height: 580px; overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 760px) { .media--scroll { height: 320px; } }
+.media--laptop, .media--laptop:is(*) { height: auto; aspect-ratio: 1979 / 828; }
+.media picture { display: block; }
+.anot { display: none; list-style: none; margin: 0; padding: 0; flex-direction: column; gap: var(--space-8); font-size: var(--fs-small); line-height: var(--lh-small); }
+.anot .pill { display: inline-block; font-weight: 600; font-size: var(--fs-xs); line-height: 20px; padding: 0 8px; border-radius: 4px; margin-right: 4px; }
+@media (max-width: 760px) { .anot { display: flex; } .media--laptop { aspect-ratio: 4 / 3; } }
 </style>
 </head>
 <body>
@@ -49,109 +69,187 @@ redirect_from: /case-cbrdoc.html
     <ol class="crumbs" aria-label="Você está em">
       <li><a href="../">Início</a></li>
       <li><a href="../projetos.html">Projetos</a></li>
-      <li aria-current="page">Plataforma jurídica CBRdoc</li>
+      <li aria-current="page">Acompanhamento jurídico em plataforma SaaS</li>
     </ol>
     <div class="stack">
-      <h1 class="h1 h1--fit" id="case-title">Plataforma jurídica CBRdoc</h1>
+      <h1 class="h1 h1--fit" id="case-title">Acompanhamento jurídico em plataforma SaaS</h1>
       <ul class="tags">
-        <li class="tag">UI e UX</li>
-        <li class="tag">Estratégia de jornada</li>
+        <li class="tag">Product Design</li>
         <li class="tag">SaaS B2B</li>
+        <li class="tag">Monetização</li>
       </ul>
-      <div class="byline">
-        <img src="../assets/profile.jpg" alt="" width="56" height="56">
-        <div>
-          <p class="byline__name"><strong>Malu Sousa</strong> · Product Designer</p>
-          <p class="byline__meta">Nova experiência de monitoramento · CBRdoc</p>
-        </div>
-      </div>
+      <p class="deck">Como única designer da CBRdoc, desenhei os serviços de acompanhamento jurídico (Dossiê CPF/CNPJ, Matrícula e Processos Judiciais) e o Painel Jurídico, que reúne todos eles.</p>
     </div>
   </section>
 
   <section class="col block stack" aria-labelledby="projeto" style="padding-block-start: var(--space-fluid-32)">
-    <h2 class="h2" id="projeto">Nova experiência de monitoramento</h2>
-    <p>A CBRdoc estava evoluindo de uma experiência baseada em consultas e solicitações pontuais para uma plataforma de acompanhamento contínuo. Depois de encontrar e consultar um processo, o usuário ainda precisava voltar ao sistema para verificar novas movimentações.</p>
-    <p>O projeto de Monitoramento buscou fechar esse ciclo, permitindo acompanhar processos continuamente e receber alertas quando houvesse novas movimentações. A experiência também conectava a ativação do monitoramento ao fluxo de uso existente, tornando o acompanhamento uma extensão natural da consulta.</p>
-    <p>Atuei na estruturação da jornada de monitoramento, definição da lógica de ativação e organização da experiência de acompanhamento dentro da plataforma. O objetivo de negócio era aumentar a ativação e abrir caminho para uma nova fonte de receita recorrente.</p>
+    <h2 class="h2" id="projeto">Projeto</h2>
+    <p>A CBRdoc é uma plataforma jurídica usada por departamentos jurídicos de empresas para solicitar certidões, pesquisas e documentos. A experiência terminava na entrega: o usuário pedia o documento, recebia e o ciclo se encerrava. Para saber se algo tinha mudado, precisava fazer um novo pedido.</p>
+    <p>Clientes e potenciais clientes pediam ao time de operação uma forma de acompanhar documentos e processos depois do pedido. O projeto nasceu dessa demanda, com dois objetivos: aumentar a ativação e criar uma fonte de receita recorrente.</p>
+    <h3 class="h4">Meu papel</h3>
+    <p>Fui a única designer do projeto. Desenhei os fluxos, as telas, os protótipos e os textos da interface. Nesse período, também respondia pela parte de produto: escrevia as histórias com critérios de aceite e propunha a priorização aos sócios. A decisão de reunir os serviços de acompanhamento em um painel foi minha.</p>
   </section>
 
-  <section class="col block stack" aria-labelledby="contexto">
-    <h2 class="h2" id="contexto">Contexto do produto</h2>
-    <p>A CBRdoc tinha uma experiência predominantemente transacional: o usuário solicitava ou consultava uma informação e acompanhava aquele pedido até sua conclusão. A plataforma já oferecia diferentes formas de acesso a informações jurídicas e documentais, mas o acompanhamento após a consulta ainda era limitado.</p>
-    <p>A plataforma já oferecia:</p>
-    <ul class="list">
-      <li>Solicitação de certidões</li>
-      <li>Acompanhamento de pedidos</li>
-      <li>Dossiê com informações por CPF/CNPJ</li>
-      <li>Pesquisa de processos</li>
-    </ul>
-    <p>O desafio era ampliar esse modelo para que a plataforma continuasse útil depois da consulta, permitindo acompanhar mudanças relevantes sem depender de novas consultas manuais.</p>
-    <p>Essa mudança fazia parte de uma evolução maior do produto: sair de uma lógica centrada em consultas e solicitações pontuais para uma experiência de acompanhamento contínuo. Nesse contexto, o Monitoramento de Processos passou a funcionar como uma extensão da jornada de consulta, permitindo que o usuário continuasse acompanhando um processo depois de encontrá-lo.</p>
-  </section>
-
-  <section class="col block stack" aria-labelledby="problema">
-    <h2 class="h2" id="problema">Problema de experiência</h2>
-    <p>Após concluir uma solicitação, o usuário deixava de ter suporte da plataforma para acompanhar mudanças relacionadas aos documentos e processos consultados.</p>
-    <p>O controle passava a depender de ferramentas externas, consultas recorrentes e acompanhamento manual, tornando a experiência fragmentada e reativa.</p>
-    <p>Essa dinâmica gerava dificuldades principalmente em cenários que exigiam acompanhamento frequente de regularidade documental e movimentações processuais.</p>
-    <h3 class="h4">Principais fricções identificadas</h3>
-    <ul class="list">
-      <li>Ausência de alertas automáticos</li>
-      <li>Dependência de controle manual</li>
-      <li>Necessidade de consultas repetidas</li>
-      <li>Falta de visão consolidada por CPF/CNPJ</li>
-      <li>Baixa continuidade da experiência após o pedido</li>
-    </ul>
-    <blockquote class="quote">A hipótese era de que muitos usuários só voltavam à plataforma quando já existia um problema ou uma urgência operacional.</blockquote>
-  </section>
-
-  <section class="block" aria-labelledby="estrategia">
+  <section class="block" aria-labelledby="jornada">
     <div class="col stack">
-      <h2 class="h2" id="estrategia">Estratégia de jornada</h2>
-      <p>O principal desafio do projeto foi integrar o monitoramento à estrutura existente da plataforma, além de criar um módulo para ele.</p>
-      <p>A funcionalidade foi distribuída estrategicamente ao longo da jornada: no momento da solicitação, no acompanhamento por CPF/CNPJ e na visão de pedidos no módulo.</p>
-      <p>A ideia era manter coerência com o modelo mental do usuário e oferecer a ativação no momento de maior intenção.</p>
+      <h2 class="h2" id="jornada">Da consulta ao acompanhamento</h2>
+      <p>Com os novos serviços, a jornada continua depois da entrega: o usuário ativa o acompanhamento, recebe um alerta quando algo muda, avalia o que aconteceu e decide se precisa tomar alguma providência.</p>
     </div>
     <div class="wide media-row">
-      <div class="media cm-media"><img src="../assets/cbrdoc/monit-jornada.png" alt="Jornada antes e depois do monitoramento" width="2400" height="630" loading="lazy" onerror="this.parentElement.classList.add('is-missing')"><div class="slot">Imagem: jornada antes e depois</div></div>
+      <div class="media cm-media"><img src="../assets/cbrdoc/monit-jornada.png" alt="Jornada antes: solicitar, receber e fim. Jornada depois: solicitar, monitorar, alertar, resolver e acompanhar" width="2400" height="630" loading="lazy" onerror="this.parentElement.classList.add('is-missing')"><div class="slot">Imagem: jornada antes e depois</div></div>
     </div>
   </section>
 
-  <section class="block" aria-labelledby="estrutura">
+  <section class="block" aria-labelledby="etapas">
     <div class="col stack">
-      <h2 class="h2" id="estrutura">Estrutura da experiência</h2>
-      <h3 class="h3" id="ativacao">Ativação no momento certo</h3>
-      <p>O monitoramento foi integrado ao fluxo de checkout de certidões e pesquisas processuais, aproveitando o momento em que o usuário já demonstrava preocupação com regularidade documental e possíveis riscos.</p>
-      <p>Em vez de depender de uma configuração posterior dentro da central de monitoramento, a ativação acontece no contexto da própria solicitação, com o objetivo de facilitar a adesão.</p>
-      <p>A decisão também evitava que o monitoramento fosse percebido como uma funcionalidade separada da jornada principal da plataforma.</p>
+      <h2 class="h2" id="etapas">Entregas em etapas</h2>
+      <p>O acompanhamento foi construído em partes, cada uma apoiada na anterior.</p>
     </div>
     <div class="wide media-row">
-      <div class="media cm-media"><img src="../assets/cbrdoc/monit-ativacao.png" alt="Fluxo de ativação do monitoramento no checkout" width="1575" height="804" loading="lazy" onerror="this.parentElement.classList.add('is-missing')"><div class="slot">Imagem: fluxo de ativação</div></div>
+      <ol class="cards cards--4">
+        <li class="card-t"><p class="k">Etapa 1</p><p class="t">Dossiê CPF/CNPJ</p><p>Relatório com as certidões que o usuário pedia separadamente.</p></li>
+        <li class="card-t"><p class="k">Etapa 2</p><p class="t">Matrícula</p><p>Alertas de novas movimentações na matrícula de um imóvel.</p></li>
+        <li class="card-t"><p class="k">Etapa 3</p><p class="t">Painel Jurídico</p><p>Os serviços de acompanhamento em um só lugar.</p></li>
+        <li class="card-t"><p class="k">Etapa 4</p><p class="t">Processos Judiciais</p><p>Alertas de novas movimentações nos processos de um CPF ou CNPJ.</p></li>
+      </ol>
     </div>
   </section>
 
   <section class="block" aria-labelledby="dossie">
     <div class="col stack">
-      <h3 class="h3" id="dossie">Dossiê</h3>
-      <p>O dossiê já existia como uma funcionalidade da plataforma, reunindo informações de diferentes consultas em uma visão única por CPF ou CNPJ. Durante o projeto, ele passou a desempenhar um papel importante na jornada de monitoramento.</p>
-      <p>Além de centralizar dados cadastrais, processos e indicadores, o dossiê passou a exibir o status do monitoramento e permitir novas ações a partir do mesmo contexto, evitando que o usuário precisasse alternar entre diferentes áreas da plataforma.</p>
-      <p>Dessa forma, cada CPF ou CNPJ passou a ter um ponto único de consulta e acompanhamento, reforçando a continuidade da experiência.</p>
+      <h2 class="h2" id="dossie">Dossiê CPF/CNPJ</h2>
+      <p>Para levantar a situação de uma pessoa ou empresa, o usuário pedia cada certidão separadamente. Desenhei o fluxo que automatiza essas solicitações e reúne o resultado em um relatório único por CPF ou CNPJ: dados cadastrais, financeiro, judicial, societário, trabalhista, tributário, contatos e compliance.</p>
+      <p>No próprio Dossiê, o usuário atualiza as informações e ativa o monitoramento, sem começar outro fluxo. Durante o monitoramento, o Dossiê também é atualizado.</p>
+      <p>A plataforma também identifica os CPFs e CNPJs usados nos pedidos e gera um Dossiê bloqueado para cada um, com parte das informações mascarada com “*”. A intenção era mostrar que a informação já existe e levar o usuário a desbloquear, o que funciona como um pedido, com cobrança única.</p>
     </div>
     <div class="wide media-row">
-      <div class="media cm-media"><img src="../assets/cbrdoc/monit-dossie.png" alt="Fluxo do dossiê com status do monitoramento" width="1979" height="861" loading="lazy" onerror="this.parentElement.classList.add('is-missing')"><div class="slot">Imagem: fluxo do dossiê</div></div>
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-dossie.png"><img src="../assets/cbrdoc/monit-dossie-v2.png" alt="Dossiê de um CPF com dados do titular, score financeiro, botões Ativar monitoramento e Atualizar Dossiê e cards por categoria" width="3958" height="1778" loading="lazy"></picture></div>
+        <figcaption class="caption">Dossiê de um CPF. Os dados do titular são fictícios.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Visão consolidada</span> Informações principais do titular reunidas em um único contexto.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Ativação contextual</span> O monitoramento também pode ser iniciado diretamente pelo dossiê.</li><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Atualização</span> Permite gerar uma nova consulta sem iniciar um fluxo separado.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Acompanhamento</span> Consultas agrupadas para facilitar a navegação.</li></ul>
+      </figure>
+    </div>
+    <div class="wide media-row">
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-dossie-bloqueado.png"><img src="../assets/cbrdoc/dossie-bloqueado-v4.png" alt="Dossiê bloqueado de um CNPJ, com o menu Investigar ativo: faixa azul com o botão Desbloquear Dossiê, nome da empresa e score mascarados e oito categorias com cadeado" width="3958" height="2106" loading="lazy"></picture></div>
+        <figcaption class="caption">Dossiê bloqueado. Os dados são fictícios.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Geração automática</span> Criado a partir de um CPF ou CNPJ usado em pedido.</li><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Informação mascarada</span> Os dados existem, mas ficam ocultos até o desbloqueio.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Desbloqueio</span> Funciona como um pedido: vai para o carrinho, com cobrança única.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Prévia</span> Mostra como cada categoria fica depois de liberada.</li></ul>
+      </figure>
+    </div>
+    <div class="col stack" style="margin-top: var(--space-fluid-48)">
+      <h3 class="h3" id="ativacao">Ativar no momento do pedido</h3>
+      <p>Dossiê e Monitoramento da Certidão aparecem no próprio pedido, como configurações adicionais e opcionais. A ideia era oferecer o acompanhamento quando o usuário já está pedindo o documento, sem exigir uma configuração separada depois.</p>
+      <p>O Monitoramento da Certidão acompanha a certidão até o vencimento, pede uma nova automaticamente e avisa o usuário se o resultado mudar. Depois de ativado, ele fica no menu Automações, e não no Painel, porque funciona como uma renovação automática, e não como um monitoramento de movimentações.</p>
+    </div>
+    <div class="wide media-row">
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-ativacao.png"><img src="../assets/cbrdoc/monit-ativacao-v2.png" alt="Tela Solicitar Documento com Configurações Adicionais: ativar Dossiê do CPF/CNPJ e Monitoramento da Certidão, ao lado do resumo do pedido" width="3958" height="1778" loading="lazy"></picture></div>
+        <figcaption class="caption">Ativação de Dossiê e Monitoramento da Certidão no pedido.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(243,199,74);color:#222">Oferta contextual</span> Dossiê e Monitoramento são apresentados como serviços adicionais no pedido, no momento em que o usuário já está realizando uma consulta.</li><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Ativação simplificada</span> O usuário pode ativar o Dossiê para reunir informações sobre o CPF ou CNPJ consultado.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Acompanhamento</span> O usuário pode ativar o monitoramento sem precisar configurar os eventos.</li></ul>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="matricula">
+    <div class="col stack">
+      <h2 class="h2" id="matricula">Matrícula</h2>
+      <p>Desenhei o fluxo e as telas do monitoramento de matrícula. O usuário informa onde a matrícula está registrada e o número, define o período de acompanhamento e recebe um aviso por e-mail quando uma alteração é identificada. Os dados vêm da API da ONR.</p>
+    </div>
+    <div class="wide media-row">
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-matricula-criacao.png"><img src="../assets/cbrdoc/matricula-criacao.png" alt="Tela Novo monitoramento de matrícula com localização, número da matrícula, datas de início e término e o resumo do pedido" width="3958" height="1844" loading="lazy"></picture></div>
+        <figcaption class="caption">Criação do monitoramento de matrícula.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Localização</span> Estado, cidade e cartório definem onde a matrícula será consultada.</li><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Período</span> A data de término é calculada a partir do início: 30 dias depois.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Resumo do pedido</span> O que está incluído e o aviso por e-mail, antes de ativar.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Como funciona</span> Explica a consulta ao cartório e o aviso quando houver alteração.</li></ul>
+      </figure>
+    </div>
+    <div class="wide media-row">
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-matricula-detalhe.png"><img src="../assets/cbrdoc/matricula-detalhe.png" alt="Tela de uma matrícula acompanhada com status ativo, período do monitoramento, dados da matrícula e o extrato de alterações vazio" width="3958" height="1844" loading="lazy"></picture></div>
+        <figcaption class="caption">Acompanhamento de uma matrícula. Dados fictícios.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Status e período</span> Matrícula ativa, com início e término do acompanhamento.</li><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Dados da matrícula</span> Imóvel, cartório e localização da matrícula acompanhada.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Extrato de alterações</span> Alterações encontradas no período, com data do resultado e do registro.</li><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Estado vazio</span> Explica o que vai aparecer quando houver alterações.</li></ul>
+      </figure>
     </div>
   </section>
 
   <section class="block" aria-labelledby="painel">
     <div class="col stack">
-      <h3 class="h3" id="painel">Painel Jurídico</h3>
-      <p>O Painel Jurídico foi criado para reunir, em um único lugar, as duas principais funcionalidades de acompanhamento jurídico da plataforma: Dossiê e Monitoramento.</p>
-      <p>Antes, essas experiências estavam distribuídas em áreas diferentes. Com a criação do novo painel, o usuário passou a ter uma visão geral dos dossiês e monitoramentos ativos, além de um histórico para localizar e acessar cada acompanhamento.</p>
-      <p>A estrutura também facilita o retorno ao monitoramento criado, permitindo que o usuário consulte suas atualizações sem precisar refazer a busca ou navegar por diferentes áreas da plataforma.</p>
+      <h2 class="h2" id="painel">Painel Jurídico</h2>
+      <p>Conforme os serviços de acompanhamento foram definidos, decidi reuni-los em um ponto central, para que o departamento jurídico não precisasse procurar cada um em uma área diferente. Cada serviço manteve a sua experiência própria. Antes, o Dossiê ficava isolado no menu Investigar. O Painel entrou no menu Monitoramento, e o Dossiê continua acessível também por Investigar.</p>
+      <p>O Painel tem três camadas: indicadores, os cards de cada serviço e a atividade recente, com uma busca que vale para todos os serviços.</p>
     </div>
     <div class="wide media-row">
-      <div class="media cm-media"><img src="../assets/cbrdoc/monit-painel.png" alt="Painel Jurídico com dossiês e monitoramentos ativos" width="1920" height="846" loading="lazy" onerror="this.parentElement.classList.add('is-missing')"><div class="slot">Imagem: Painel Jurídico</div></div>
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-painel.png"><img src="../assets/cbrdoc/painel-juridico-v3.png" alt="Painel Jurídico com indicadores, cards de Dossiê CPF/CNPJ, Processos Judiciais e Matrícula e a tabela de atividade recente com busca" width="3958" height="1844" loading="lazy"></picture></div>
+        <figcaption class="caption">Painel Jurídico. Números e dados fictícios. Processos Judiciais aguarda desenvolvimento.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Indicadores</span> Um por serviço, mais as atualizações dos últimos 7 dias.</li><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Serviços</span> Dossiê, Processos Judiciais e Matrícula, cada um com a sua área.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Busca única</span> Por nome, CPF ou CNPJ, processo ou matrícula, em todos os serviços.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Atividade recente</span> Todos os acompanhamentos em uma lista, com status e última atualização.</li></ul>
+      </figure>
     </div>
+  </section>
+
+  <section class="block" aria-labelledby="processos">
+    <div class="col stack">
+      <h2 class="h2" id="processos">Processos Judiciais</h2>
+      <p>O usuário busca os processos vinculados a um CPF ou CNPJ, escolhe quais acompanhar e recebe alertas de novas movimentações. O design está pronto e aguarda desenvolvimento.</p>
+    </div>
+    <div class="wide media-row">
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-processos-lista.png"><img src="../assets/cbrdoc/processos-lista.png" alt="Tela Monitoramento de processos com abas, busca, botão Novo Monitoramento e a lista de monitoramentos por CPF/CNPJ e por processo" width="3958" height="1656" loading="lazy"></picture></div>
+        <figcaption class="caption">Lista de monitoramentos de processos. Dados fictícios.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Abas</span> Separam os monitoramentos de pessoas e empresas dos de processos.</li><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Dois tipos</span> Por CPF ou CNPJ, ou por um processo específico.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Novo monitoramento</span> Criação de um acompanhamento direto da lista.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Escopo</span> Quantos processos cada monitoramento acompanha.</li></ul>
+      </figure>
+    </div>
+    <div class="wide media-row">
+      <figure class="stack">
+        <div class="media cm-media cm-media--clear media--scroll media--laptop" tabindex="0" aria-label="Role para ver a tela inteira"><picture><source media="(max-width: 760px)" srcset="../assets/cbrdoc/m-processos-detalhe.png"><img src="../assets/cbrdoc/processos-detalhe.png" alt="Detalhe de um processo monitorado: partes, período do monitoramento, linha do tempo de movimentações, dados do processo, resumo gerado por IA e texto oficial da decisão" width="3958" height="3782" loading="lazy"></picture></div>
+        <figcaption class="caption">Detalhe de um processo monitorado. Dados fictícios. Role a imagem para ver a tela inteira.</figcaption>
+        <ul class="anot"><li><span class="pill" style="background:rgb(208,75,45);color:#fff">Partes</span> Autor, réu e os advogados de cada lado.</li><li><span class="pill" style="background:rgb(124,69,236);color:#fff">Monitoramento</span> Validade, última verificação e movimentações novas desde a última visita.</li><li><span class="pill" style="background:rgb(243,199,74);color:#222">Linha do tempo</span> Marca quando o monitoramento começou. O que vem antes veio da pesquisa inicial.</li><li><span class="pill" style="background:rgb(47,111,219);color:#fff">Entenda o caso</span> Resumo do processo gerado por IA, com aviso de que pode conter imprecisões.</li><li><span class="pill" style="background:rgb(61,136,82);color:#fff">Decisão</span> Texto oficial do processo, ao lado do resumo.</li></ul>
+      </figure>
+    </div>
+  </section>
+
+  <section class="col block stack" aria-labelledby="entrega">
+    <h2 class="h2" id="entrega">Entrega</h2>
+    <p>Dossiê CPF/CNPJ, Monitoramento da Certidão, Matrícula e o Painel Jurídico estão em produção. Processos Judiciais tem o design pronto e aguarda desenvolvimento.</p>
+  </section>
+
+  <section class="col block stack" aria-labelledby="aprendizados">
+    <h2 class="h2" id="aprendizados">Aprendizados</h2>
+    <ul class="list">
+      <li><strong>Oferecer onde o usuário já está.</strong> Colocar o Dossiê e o aviso de vencimento dentro do pedido evitou criar um caminho novo para o usuário descobrir.</li>
+      <li><strong>Mostrar antes de cobrar.</strong> No Dossiê bloqueado, mostrar que a informação existe, mesmo mascarada, deixa claro o que o usuário ganha ao desbloquear.</li>
+      <li><strong>Centralizar sem apagar o caminho antigo.</strong> O Painel reuniu os serviços, mas o Dossiê continuou acessível por Investigar.</li>
+      <li><strong>O nome precisa descrever o que o serviço faz.</strong> “Monitoramento da Certidão” promete acompanhar movimentações, mas o serviço renova a certidão no vencimento, tanto que fica em Automações. Um nome como “Renovação automática” deixaria isso claro desde o pedido.</li>
+      <li><strong>Sem teste, a decisão continua sendo hipótese.</strong> As soluções foram para produção sem validação com usuários. Da próxima vez, eu testaria pelo menos o fluxo de ativação antes.</li>
+    </ul>
+  </section>
+
+  <section class="col block stack" aria-labelledby="proximos">
+    <h2 class="h2" id="proximos">Próximos passos</h2>
+    <p>Ainda não há dados de impacto. Estes seriam os indicadores para saber se o projeto atingiu os objetivos de ativação e receita recorrente:</p>
+    <ul class="list">
+      <li><strong>Ativação no pedido:</strong> percentual de pedidos com Dossiê ou Monitoramento da Certidão ativados.</li>
+      <li><strong>Desbloqueio do Dossiê:</strong> percentual de Dossiês bloqueados que viram pedido.</li>
+      <li><strong>Renovação:</strong> percentual de monitoramentos de matrícula renovados ao fim do período contratado.</li>
+      <li><strong>Retorno ao Painel:</strong> frequência com que os usuários voltam ao Painel e abrem as movimentações depois de um alerta.</li>
+    </ul>
+  </section>
+
+  <section class="wide related" aria-labelledby="parecidos">
+    <h2 class="related__title" id="parecidos">Cases parecidos</h2>
+    <ul class="related__grid">
+      <li><a class="project" href="cbrdoc-ds.html">
+        <div class="project__media"><img src="../assets/projetos/cbrdoc-ds-capa-v5.jpg" alt="" loading="lazy" width="1026" height="486"></div>
+        <div class="project__body"><h3 class="project__title">Design System e redesign de plataforma SaaS</h3><p class="project__text">Criação do Design System com tokens e redesign dos fluxos principais, com IA para gerar variações de tela, protótipos e documentação.</p></div>
+      </a></li>
+      <li><a class="project" href="esg.html">
+        <div class="project__media"><img src="../assets/projetos/esg-capa.jpg" alt="" loading="lazy" width="1026" height="486"></div>
+        <div class="project__body"><h3 class="project__title">Plataforma para gerenciar ações de ESG</h3><p class="project__text">Solução que ajuda empresas com ações ESG. O projeto inclui imersão, prototipação e testes de usabilidade.</p></div>
+      </a></li>
+      <li><a class="project" href="passageiros.html">
+        <div class="project__media"><img src="../assets/projetos/app-passageiros-capa-v2.jpg" alt="" loading="lazy" width="1026" height="486"></div>
+        <div class="project__body"><h3 class="project__title">APP para passageiros | Mobile UI/UX</h3><p class="project__text">Redesign de aplicativo, com foco em melhorar a experiência do usuário com nova identidade visual e funcionalidades otimizadas.</p></div>
+      </a></li>
+    </ul>
   </section>
 
   <div class="col back"><a href="../projetos.html">← Voltar para projetos</a></div>
